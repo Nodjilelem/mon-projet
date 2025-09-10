@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+header {
+  background: #6b4226;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+main {
+  padding: 2rem;
+}
+section {
+  margin: 2rem 0;
+}
+.services {
+  display: flex;
+  gap: 1rem;
+}
+.card {
+  background: #f4f4f4;
+  padding: 1rem;
+  flex: 1;
+  border-radius: 8px;
+  text-align: center;
+  transition: background 0.3s;
+}
+.card:hover {
+  background: #ddd;
+}
+button {
+  background: #6b4226;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button:hover {
+  background: #8a5a38;
+}
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique de Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Boutique de Super Café</h1>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <h2>Bienvenue</h2>
+      <p>Découvrez nos cafés artisanaux et savourez l’instant </p>
+      <button id="btnMessage">Cliquez</button>
+    </section>
+
+    <section id="services">
+      <h2>Nos Services</h2>
+      <div class="services">
+        <div class="card">Vente de café</div>
+        <div class="card">Pâtisseries maison</div>
+        <div class="card">Livraison rapide</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contactez-nous</h2>
+      <form id="formContact">
+        <label for="nom">Nom :</label><br>
+        <input type="text" id="nom" required><br><br>
+        <label for="message">Message :</label><br>
+        <textarea id="message" required></textarea><br><br>
+        <button id="btnContact">Envoyer</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Boutique de Super Café - Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
